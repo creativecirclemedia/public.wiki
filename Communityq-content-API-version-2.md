@@ -1,10 +1,6 @@
 # Content API
 
-The content API is a REST interface. It's old now, written 5+ years ago, is a little crude, and needs to be converted to our latest standards (JWT auth + SSL), but it gets the job done.
-
-Incidentally, the controller is here:
-
-<https://github.com/creativecirclemedia/communityq/blob/master/app/api/content/index.php>
+The content API is a REST interface. It's old now, written 5+ years ago, is a little crude, and needs to be upgraded to our latest standards (JWT auth + SSL)... but it gets the job done.
 
 ## Rules
 - All requests should be POSTs
